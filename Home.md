@@ -33,3 +33,5 @@ On macOS, be sure it has installed X11. [go to xquartz.org](https://www.xquartz.
 - [Bit calculator](https://bit-calculator.com/es/desplazamiento-de-bit)
 - [Permissions bits for open function](https://www.gnu.org/software/libc/manual/html_node/Permission-Bits.html)
 - [Rotation matrix (spanish - wikipedia](https://es.wikipedia.org/wiki/Matriz_de_rotaci%C3%B3n)
+- [Test by Dustin42Codam](https://github.com/Dustin42Codam/cub3d_destroyer)
+- [Test by MichelleJiam](https://github.com/MichelleJiam/cub3D_tester)
